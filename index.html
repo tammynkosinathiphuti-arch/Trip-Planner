@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voyagr - Premium Travel Planner</title>
+  <meta name="description" content="Plan premium adventures with curated trips, trusted guides, and seamless booking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-bg"></div>
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">
+        <span class="logo-dot"></span>
+        Voyagr
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="navList">
+        <a href="#trips">Trips</a>
+        <a href="#popular">Experiences</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-outline">Sign In</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Luxury trips, zero stress</p>
+        <h1>Life is adventure. Make the best of it.</h1>
+        <p class="hero-sub">Discover handpicked destinations, flexible itineraries, and premium stays designed for modern explorers.</p>
+        <form class="search-bar" action="#" method="get">
+          <input type="text" placeholder="Where do you want to go?" aria-label="Destination">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="stats container reveal">
+      <article>
+        <h3>40k+</h3>
+        <p>Happy Travelers</p>
+      </article>
+      <article>
+        <h3>120+</h3>
+        <p>Amazing Places</p>
+      </article>
+      <article>
+        <h3>4.9</h3>
+        <p>Guest Rating</p>
+      </article>
+      <article>
+        <h3>24/7</h3>
+        <p>Live Support</p>
+      </article>
+    </section>
+
+    <section id="popular" class="container section reveal">
+      <div class="section-head">
+        <h2>Popular things to do</h2>
+        <a href="#" class="text-link">View all</a>
+      </div>
+      <div class="popular-grid">
+        <article class="chip-card"><span>🏛</span><h4>City Tours</h4></article>
+        <article class="chip-card"><span>🌊</span><h4>Water Sports</h4></article>
+        <article class="chip-card"><span>🏕</span><h4>Camping</h4></article>
+        <article class="chip-card"><span>🏔</span><h4>Hiking</h4></article>
+        <article class="chip-card"><span>🍽</span><h4>Food Walks</h4></article>
+      </div>
+    </section>
+
+    <section id="trips" class="container section reveal">
+      <div class="section-head">
+        <h2>Featured trips</h2>
+        <a href="#" class="text-link">Explore all</a>
+      </div>
+      <div class="trip-grid">
+        <article class="trip-card">
+          <img src="./images/image.png" alt="Rocky mountain panorama">
+          <div class="trip-content">
+            <h3>Alps Escape</h3>
+            <p>7 days · Switzerland</p>
+            <div class="trip-meta">
+              <strong>$1,850</strong>
+              <button class="btn btn-primary btn-sm">View Deal</button>
+            </div>
+          </div>
+        </article>
+        <article class="trip-card">
+          <img src="./images/image-1.png" alt="Blue ocean island">
+          <div class="trip-content">
+            <h3>Bali Serenity</h3>
+            <p>5 days · Indonesia</p>
+            <div class="trip-meta">
+              <strong>$1,240</strong>
+              <button class="btn btn-primary btn-sm">View Deal</button>
+            </div>
+          </div>
+        </article>
+        <article class="trip-card">
+          <img src="./images/image-2.png" alt="Desert canyon landscape">
+          <div class="trip-content">
+            <h3>Canyon Nights</h3>
+            <p>4 days · Arizona, USA</p>
+            <div class="trip-meta">
+              <strong>$980</strong>
+              <button class="btn btn-primary btn-sm">View Deal</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="container section reveal">
+      <div class="section-head">
+        <h2>What our clients say</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Beautifully organized and incredibly smooth from booking to arrival."</p>
+          <h4>Rachel M.</h4>
+        </article>
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"The itinerary felt custom-made for us. Premium in every detail."</p>
+          <h4>Daniel K.</h4>
+        </article>
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Support team was amazing and the destination picks were perfect."</p>
+          <h4>Ana S.</h4>
+        </article>
+      </div>
+    </section>
+
+    <section class="container cta reveal" id="contact">
+      <div>
+        <h2>Start your world journey today</h2>
+        <p>Tell us your dream destination and we will design the perfect itinerary.</p>
+      </div>
+      <button class="btn btn-primary">Plan My Trip</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-dot"></span>Voyagr</a>
+        <p class="muted">Premium travel planning for people who want more from every trip.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#">hello@voyagr.io</a>
+        <a href="#">+1 (555) 018-3376</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Voyagr. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
